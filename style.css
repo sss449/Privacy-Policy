@@ -1,0 +1,216 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* === Контейнер политики === */
+.privacy-container {
+    max-width: 800px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 2rem;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.03), 0 8px 18px rgba(0, 0, 0, 0.04);
+    padding: 2.5rem 2.8rem;
+    transition: all 0.2s ease;
+}
+
+/* === Заголовок самого документа === */
+.policy-main-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+    margin-bottom: 0.3rem;
+    line-height: 1.2;
+}
+
+/* Дата обновления */
+.policy-update-date {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 2.2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e9eef2;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.policy-update-date::before {
+    content: "🕒";
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* === Секции политики === */
+.policy-section {
+    margin-bottom: 2rem;
+}
+
+.policy-section:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Заголовки секций */
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    letter-spacing: -0.01em;
+}
+
+/* Номер секции в кружочке */
+.section-number {
+    background: #eef2ff;
+    color: #000000;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.2rem 0.7rem;
+    border-radius: 2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    height: 1.8rem;
+    margin-right: 0.3rem;
+}
+
+/* Контент внутри секции */
+.section-content {
+    color: #334155;
+    font-size: 0.98rem;
+    padding-left: 0.2rem;
+}
+
+.section-content p {
+    margin-bottom: 0.9rem;
+}
+
+/* Список данных (ul) */
+.data-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0.8rem 0 1.2rem 0;
+}
+
+.data-list li {
+    position: relative;
+    padding-left: 1.6rem;
+    margin-bottom: 0.6rem;
+    color: #334155;
+}
+
+/* Кастомный маркер списка */
+.data-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0.2rem;
+    color: #000000;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+/* Блок с контактной информацией */
+.highlight-contact {
+    background: #f8fafc;
+    border-radius: 1rem;
+    padding: 1.2rem 1.4rem;
+    margin: 1.2rem 0 0.8rem 0;
+    border: 1px solid #e2e8f0;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+/* Ссылка на email */
+.contact-email {
+    color: #000000;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px dashed #000000;
+    transition: opacity 0.15s;
+}
+
+.contact-email:hover {
+    opacity: 0.75;
+}
+
+/* Инлайн-код (URL сайта) */
+.inline-code {
+    background: #f1f5f9;
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.4rem;
+    font-family: 'Inter', monospace;
+    font-size: 0.9rem;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+/* Заметка о cookie */
+.cookie-note {
+    margin-top: 0.5rem;
+    font-style: italic;
+    color: #475569;
+}
+
+/* Разделительная линия */
+.divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 1.8rem 0 1.2rem 0;
+}
+
+/* Текст в последней секции */
+.last-section-note {
+    font-weight: 500;
+    color: #1e293b;
+}
+
+/* Подвал с копирайтом */
+.footer-note {
+    font-size: 0.85rem;
+    color: #64748b;
+    text-align: center;
+    padding-top: 0.3rem;
+}
+
+/* === Адаптивность для мобильных устройств === */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem 0.75rem;
+    }
+    .privacy-container {
+        padding: 1.8rem 1.5rem;
+        border-radius: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .policy-main-title {
+        font-size: 1.8rem;
+    }
+    .section-title {
+        font-size: 1.1rem;
+    }
+}
