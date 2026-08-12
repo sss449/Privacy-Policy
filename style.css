@@ -1,216 +1,181 @@
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    background: #f5f7fb;
-    color: #1e293b;
-    line-height: 1.6;
-    padding: 2rem 1rem;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    min-height: 100vh;
+    background: #0b0b0e;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     -webkit-font-smoothing: antialiased;
 }
 
-/* === Контейнер политики === */
-.privacy-container {
-    max-width: 800px;
-    width: 100%;
-    background: #ffffff;
-    border-radius: 2rem;
-    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.03), 0 8px 18px rgba(0, 0, 0, 0.04);
-    padding: 2.5rem 2.8rem;
-    transition: all 0.2s ease;
-}
-
-/* === Заголовок самого документа === */
-.policy-main-title {
-    font-size: 2.2rem;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    color: #0f172a;
-    margin-bottom: 0.3rem;
-    line-height: 1.2;
-}
-
-/* Дата обновления */
-.policy-update-date {
-    font-size: 0.95rem;
-    font-weight: 500;
-    color: #64748b;
-    margin-bottom: 2.2rem;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid #e9eef2;
+.privacy-wrapper {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    min-height: 100vh;
     display: flex;
-    align-items: center;
-    gap: 0.35rem;
-}
-
-.policy-update-date::before {
-    content: "🕒";
-    font-size: 1rem;
-    opacity: 0.8;
-}
-
-/* === Секции политики === */
-.policy-section {
-    margin-bottom: 2rem;
-}
-
-.policy-section:last-of-type {
-    margin-bottom: 0;
-}
-
-/* Заголовки секций */
-.section-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: #0f172a;
-    margin-bottom: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    letter-spacing: -0.01em;
-}
-
-/* Номер секции в кружочке */
-.section-number {
-    background: #eef2ff;
-    color: #000000;
-    font-size: 0.9rem;
-    font-weight: 600;
-    padding: 0.2rem 0.7rem;
-    border-radius: 2rem;
-    display: inline-flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
-    min-width: 2rem;
-    height: 1.8rem;
-    margin-right: 0.3rem;
 }
 
-/* Контент внутри секции */
+.policy-back {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #5a5a72;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.policy-back:hover {
+    color: #8b7cf7;
+}
+
+.privacy-container {
+    background: #12121a;
+    border-radius: 24px;
+    padding: 48px 56px;
+    border: 1px solid #1e1e2a;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+}
+
+.policy-main-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 4px;
+    letter-spacing: -0.5px;
+}
+
+.policy-main-title span {
+    color: #8b7cf7;
+}
+
+.policy-update-date {
+    color: #5a5a72;
+    font-size: 14px;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #1a1a28;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
 .section-content {
-    color: #334155;
-    font-size: 0.98rem;
-    padding-left: 0.2rem;
+    color: #b8b8d0;
+    font-size: 15px;
+    line-height: 1.8;
+    padding-left: 20px;
 }
 
 .section-content p {
-    margin-bottom: 0.9rem;
+    margin-bottom: 10px;
 }
 
-/* Список данных (ul) */
+.section-content strong {
+    color: #e8e8ed;
+    font-weight: 600;
+}
+
 .data-list {
-    list-style: none;
-    padding-left: 0;
-    margin: 0.8rem 0 1.2rem 0;
+    padding-left: 20px;
+    margin: 8px 0 12px;
+    list-style-type: none;
 }
 
 .data-list li {
+    padding: 3px 0;
+    color: #b8b8d0;
     position: relative;
-    padding-left: 1.6rem;
-    margin-bottom: 0.6rem;
-    color: #334155;
+    padding-left: 20px;
 }
 
-/* Кастомный маркер списка */
 .data-list li::before {
-    content: "•";
+    content: '•';
     position: absolute;
-    left: 0.2rem;
-    color: #000000;
-    font-weight: 600;
-    font-size: 1.2rem;
-    line-height: 1.4;
+    left: 0;
+    color: #8b7cf7;
+    font-weight: 700;
 }
 
-/* Блок с контактной информацией */
+.inline-code {
+    background: #0e0e16;
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-family: 'SF Mono', 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: #b8b8d0;
+    border: 1px solid #1a1a28;
+}
+
 .highlight-contact {
-    background: #f8fafc;
-    border-radius: 1rem;
-    padding: 1.2rem 1.4rem;
-    margin: 1.2rem 0 0.8rem 0;
-    border: 1px solid #e2e8f0;
-    font-weight: 500;
-    word-break: break-word;
+    background: #0e0e16;
+    border: 1px solid #1a1a28;
+    border-radius: 12px;
+    padding: 14px 20px;
+    margin: 12px 0;
+    font-size: 16px;
 }
 
-/* Ссылка на email */
 .contact-email {
-    color: #000000;
-    font-weight: 600;
+    color: #8b7cf7;
     text-decoration: none;
-    border-bottom: 1px dashed #000000;
-    transition: opacity 0.15s;
+    font-weight: 500;
 }
 
 .contact-email:hover {
-    opacity: 0.75;
+    text-decoration: underline;
 }
 
-/* Инлайн-код (URL сайта) */
-.inline-code {
-    background: #f1f5f9;
-    padding: 0.15rem 0.5rem;
-    border-radius: 0.4rem;
-    font-family: 'Inter', monospace;
-    font-size: 0.9rem;
-    color: #0f172a;
-    font-weight: 500;
-}
-
-/* Заметка о cookie */
-.cookie-note {
-    margin-top: 0.5rem;
-    font-style: italic;
-    color: #475569;
-}
-
-/* Разделительная линия */
 .divider {
     border: none;
-    border-top: 1px solid #e2e8f0;
-    margin: 1.8rem 0 1.2rem 0;
+    border-top: 1px solid #1a1a28;
+    margin: 32px 0 20px;
 }
 
-/* Текст в последней секции */
-.last-section-note {
-    font-weight: 500;
-    color: #1e293b;
-}
-
-/* Подвал с копирайтом */
 .footer-note {
-    font-size: 0.85rem;
-    color: #64748b;
     text-align: center;
-    padding-top: 0.3rem;
-}
-
-/* === Адаптивность для мобильных устройств === */
-@media (max-width: 600px) {
-    body {
-        padding: 1rem 0.75rem;
-    }
-    .privacy-container {
-        padding: 1.8rem 1.5rem;
-        border-radius: 1.5rem;
-    }
+    color: #4a4a5e;
+    font-size: 14px;
 }
 
 @media (max-width: 480px) {
-    .policy-main-title {
-        font-size: 1.8rem;
+    .privacy-wrapper {
+        padding: 12px;
     }
+
+    .privacy-container {
+        padding: 24px 18px;
+        border-radius: 16px;
+    }
+
+    .policy-main-title {
+        font-size: 26px;
+    }
+
     .section-title {
-        font-size: 1.1rem;
+        font-size: 17px;
+    }
+
+    .section-content {
+        padding-left: 0;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .data-list li {
+        padding-left: 16px;
+    }
+
+    .highlight-contact {
+        padding: 10px 14px;
+        font-size: 14px;
+        word-break: break-word;
+    }
+
+    .policy-update-date {
+        font-size: 12px;
     }
 }
